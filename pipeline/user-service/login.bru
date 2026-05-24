@@ -1,0 +1,22 @@
+{
+  "name": "Login User",
+  "type": "http",
+  "seq": 2,
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8081/api/auth/login",
+    "headers": [
+      {
+        "name": "Content-Type",
+        "value": "application/json"
+      }
+    ],
+    "body": {
+      "mode": "json",
+      "json": {
+        "username": "testuser",
+        "password": "password123"
+      }
+    }
+  }
+}
